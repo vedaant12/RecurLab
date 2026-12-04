@@ -1,16 +1,35 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 backend/.venv/
 .venv/
+venv/
+*.egg-info/
 
 # Node
-frontend/node_modules/
+node_modules/
 frontend/dist/
-frontend/.env
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
 
 # OS / editors
 .DS_Store
+Thumbs.db
 .idea/
 .vscode/
+*.swp
+.claude/
